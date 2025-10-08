@@ -1,0 +1,27 @@
+# Python venvs
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model artifacts
+models/
+!models/.gitkeep
+
+# Logs / temp files
+*.log
+.DS_Store
+
+# FastAPI/uvicorn caches
+.uvicorn/
+
+# Test outputs
+/.pytest_cache/
+/.coverage
+*.cover
+
+# IDE project config
+.vscode/
+.idea/
